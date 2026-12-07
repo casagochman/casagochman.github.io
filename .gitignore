@@ -1,0 +1,7 @@
+# Working files that stay off the public site
+.claude/
+.impeccable/
+assets/
+content/
+DESIGN.md
+PRODUCT.md

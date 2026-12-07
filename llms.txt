@@ -1,0 +1,22 @@
+# Yoav Gochman
+
+> Spatial data scientist and software engineer based in London. Uses applied research and network science to answer spatial questions about cities and how people move through them. MSc Urban Spatial Science (Distinction), UCL Centre for Advanced Spatial Analysis (CASA); BSc Computer Science, Hebrew University of Jerusalem; five years of software engineering at Taboola.
+
+Methods: network science, graph and search algorithms, failure simulation, machine learning (SHAP), spatial statistics (GWR, Local Moran's I), remote sensing (Google Earth Engine), agent-based modelling (NetLogo), spatial interaction (gravity) models, spatial web apps.
+
+## Projects
+
+- [Rail fragility, with Transport for London](https://yoavgochman.com/#tfl): MSc dissertation in collaboration with TfL (2026); journal paper in preparation with Prof. Elsa Arcaute (UCL CASA). A broken rail closes track out to the nearest turn-back point. Modelling that, standard single-link analysis understates the median segment's criticality 2.4×. [Dissertation PDF](https://yoavgochman.com/papers/dissertation-gochman-2026.pdf), [code](https://github.com/casagochman/tfl_casa_dependent_links_dissertation)
+- [Does nightlife predict hit-and-runs?](https://yoavgochman.com/#chicago): across nearly 219,000 Chicago crashes, nightlife density ranks 15th of 53 features; the chance to get away predicts fleeing. [Code](https://github.com/casagochman/chicago-hit-and-run)
+- [Las Vegas Turf Tracker](https://yoavgochman.com/#lasvegas): group project; a live Google Earth Engine dashboard of green cover, surface heat and water use per census tract. Yoav built the dashboard and the evapotranspiration processing. [Project site](https://yxing82.github.io/CASA0025_Final_Project)
+- [Do Roman roads still shape wealth?](https://yoavgochman.com/#roman): geographically weighted regression across 6,856 English neighbourhoods; Roman centrality predicts income along the A1 and in Brighton, and the effect reverses in Bristol and Leicester. [Code and article](https://github.com/casagochman/invisible_skeleton_roman_roads)
+- [The autonomous vehicle trap](https://yoavgochman.com/#abm): agent-based model in which comfortable self-driving cars pull riders off buses until public transport tips into collapse. [PDF](https://yoavgochman.com/papers/abm-av-trap-gochman.pdf)
+- [Which Tube stations can London least afford to lose?](https://yoavgochman.com/#underground): London Underground vulnerability under targeted station removal. [PDF](https://yoavgochman.com/papers/urban-simulation-gochman.pdf)
+- [Location intelligence: where should a new supermarket go?](https://yoavgochman.com/#supermarket): spatial interaction model comparing two candidate sites in Havering, London. [PDF](https://yoavgochman.com/papers/urban-simulation-gochman.pdf)
+- [Which search algorithm plays Halma best?](https://yoavgochman.com/#halma): group project; minimax, alpha-beta and Monte Carlo tree search agents. [PDF](https://yoavgochman.com/papers/halma-ai.pdf), [code](https://github.com/gochman/halma_ai)
+
+## Contact
+
+- [GitHub](https://github.com/casagochman)
+- [LinkedIn](https://www.linkedin.com/in/yoavgochman)
+- Email: listed on the homepage

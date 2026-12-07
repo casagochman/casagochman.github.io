@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoav Gochman / spatial data scientist and software engineer, London</title>
+  <meta name="description" content="Spatial data scientist and software engineer. I use applied research and network science to answer spatial questions about our cities and how people move through them.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yoavgochman.com/">
+  <meta property="og:title" content="Yoav Gochman / spatial data scientist and software engineer, London">
+  <meta property="og:description" content="Spatial data scientist and software engineer. Rail network fragility with TfL, crash prediction, Roman roads, agent-based models and more.">
+  <meta property="og:image" content="https://yoavgochman.com/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Map of London's rail network, segments coloured by how much a single broken rail amplifies disruption.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yoavgochman.com/">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://yoavgochman.com/#me",
+   "name": "Yoav Gochman",
+   "url": "https://yoavgochman.com/",
+   "jobTitle": "Spatial data scientist and software engineer",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "London, United Kingdom"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University College London (UCL), Centre for Advanced Spatial Analysis"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Hebrew University of Jerusalem"
+    }
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "MSc Urban Spatial Science (Distinction), UCL"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "BSc Computer Science, Hebrew University of Jerusalem"
+    }
+   ],
+   "knowsAbout": [
+    "Spatial data science",
+    "Network science",
+    "Transport network resilience",
+    "Geospatial machine learning",
+    "Spatial statistics",
+    "Geographically weighted regression",
+    "Remote sensing",
+    "Google Earth Engine",
+    "Agent-based modelling",
+    "Spatial interaction models",
+    "Software engineering",
+    "Python"
+   ],
+   "sameAs": [
+    "https://github.com/casagochman",
+    "https://www.linkedin.com/in/yoavgochman"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://yoavgochman.com/#site",
+   "url": "https://yoavgochman.com/",
+   "name": "Yoav Gochman",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   }
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#tfl",
+   "url": "https://yoavgochman.com/#tfl",
+   "name": "Rail fragility: when one broken rail closes a whole section (MSc dissertation, in collaboration with Transport for London)",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Cascading closures on London's rail network to the nearest turn-back point, and segment criticality",
+   "sameAs": [
+    "https://yoavgochman.com/papers/dissertation-gochman-2026.pdf",
+    "https://github.com/casagochman/tfl_casa_dependent_links_dissertation"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#chicago",
+   "url": "https://yoavgochman.com/#chicago",
+   "name": "Does nightlife predict hit-and-runs? (Chicago)",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Machine learning and SHAP on Chicago traffic crashes",
+   "sameAs": [
+    "https://github.com/casagochman/chicago-hit-and-run"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#lasvegas",
+   "url": "https://yoavgochman.com/#lasvegas",
+   "name": "Las Vegas Turf Tracker",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Remote sensing of turf removal and water use in Las Vegas with Google Earth Engine",
+   "sameAs": [
+    "https://yxing82.github.io/CASA0025_Final_Project"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#roman",
+   "url": "https://yoavgochman.com/#roman",
+   "name": "Do Roman roads still shape wealth?",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Geographically weighted regression of Roman roads and income in England",
+   "sameAs": [
+    "https://github.com/casagochman/invisible_skeleton_roman_roads"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#abm",
+   "url": "https://yoavgochman.com/#abm",
+   "name": "The autonomous vehicle trap",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Agent-based model of autonomous vehicles and public transport ridership",
+   "sameAs": [
+    "https://yoavgochman.com/papers/abm-av-trap-gochman.pdf"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#underground",
+   "url": "https://yoavgochman.com/#underground",
+   "name": "Which Tube stations can London least afford to lose?",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "London Underground station vulnerability and targeted removal",
+   "sameAs": [
+    "https://yoavgochman.com/papers/urban-simulation-gochman.pdf"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#supermarket",
+   "url": "https://yoavgochman.com/#supermarket",
+   "name": "Location intelligence: where should a new supermarket go?",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Spatial interaction (gravity) model for supermarket site selection in Havering, London",
+   "sameAs": [
+    "https://yoavgochman.com/papers/urban-simulation-gochman.pdf"
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://yoavgochman.com/#halma",
+   "url": "https://yoavgochman.com/#halma",
+   "name": "Which search algorithm plays Halma best?",
+   "author": {
+    "@id": "https://yoavgochman.com/#me"
+   },
+   "about": "Comparing game-tree search algorithms for Halma",
+   "sameAs": [
+    "https://yoavgochman.com/papers/halma-ai.pdf",
+    "https://github.com/gochman/halma_ai"
+   ]
+  }
+ ]
+}
+  </script>
+  <link rel="preload" href="fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme-v2"); } catch (e) {}
+      var q = /[?&]theme=(dark|light)/.exec(location.search); if (q) saved = q[1];
+      var dark = saved ? saved === "dark" : true;
+      if (dark) document.documentElement.setAttribute("data-theme", "dark");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body>
+
+<header class="wrap intro">
+  <button class="theme-toggle" type="button" aria-label="Switch colour theme">light</button>
+  <div>
+    <h1>Yoav Gochman</h1>
+    <p class="lede">Spatial data scientist and software engineer. I use applied research and network science to answer spatial questions about our cities and how people move through them.</p>
+    <p class="creds">MSc Urban Spatial Science (Distinction), UCL CASA / BSc Computer Science, Hebrew University of Jerusalem / five years of software engineering at Taboola / London</p>
+  </div>
+  <ul class="contact">
+    <li><a href="https://github.com/casagochman">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/yoavgochman">LinkedIn</a></li>
+    <li><a href="mailto:gochman6@gmail.com">gochman6@gmail.com</a></li>
+  </ul>
+</header>
+
+<section class="graph-section" aria-label="Projects and the methods they use">
+  <div class="graph-head">
+    <ul class="legend" aria-label="Method families">
+      <li><svg aria-hidden="true"><circle class="net" cx="6" cy="6" r="5"/></svg>network science</li>
+      <li><svg aria-hidden="true"><circle class="stat" cx="6" cy="6" r="5"/></svg>machine learning &amp; statistics</li>
+      <li><svg aria-hidden="true"><circle class="geo" cx="6" cy="6" r="5"/></svg>spatial &amp; remote sensing</li>
+      <li><svg aria-hidden="true"><circle class="sim" cx="6" cy="6" r="5"/></svg>simulation &amp; models</li>
+    </ul>
+  </div>
+  <svg id="graph" role="img" aria-label="Network of the eight projects connected to the methods each one uses"></svg>
+  <div id="strip" class="strip" aria-hidden="true"></div>
+</section>
+
+<main class="wrap index" id="work">
+
+  <article class="entry" id="tfl">
+    <div>
+      <h2><a href="#tfl">When one broken rail closes a whole section</a></h2>
+      <p class="meta">MSc dissertation / in collaboration with Transport for London / 2026</p>
+      <p class="meta">Journal paper in preparation with Prof. Elsa Arcaute (UCL CASA).</p>
+      <p class="insight">Traditional network-science methods rank links as if a failure stays where it starts. On a railway it spreads to the nearest point a train can turn back. Modelling that, standard single-link analysis understates the median segment's criticality <strong>2.4×</strong>.</p>
+      <ul class="tags"><li class="net">network science</li><li class="net">graph &amp; search algorithms</li><li class="sim">failure simulation</li><li class="geo">spatial web apps</li></ul>
+      <ul class="tags tech-row"><li class="tech">multilayer graph</li><li class="tech">delta centrality</li><li class="tech">turn-back points</li><li class="tech">failure–recovery simulation</li><li class="tech">OD demand</li></ul>
+      <ul class="links">
+        <li><a href="https://casagochman.github.io/domino_demo/">DOMINO simulator</a></li>
+        <li><a href="papers/dissertation-gochman-2026.pdf">pdf</a></li>
+        <li><a href="https://github.com/casagochman/tfl_casa_dependent_links_dissertation">code &amp; data</a></li>
+      </ul>
+    </div>
+    <div class="figs tfl">
+      <figure><img src="img/tfl/amplification-map-wide.jpg" width="1600" height="1307" loading="lazy" alt="Map of London's rail network with segments coloured by how much the closure model amplifies their criticality; the darkest lines run through north and east London."><figcaption>How much each segment's criticality grows once closures spread, A(e) = Δcascade / Δlink.</figcaption></figure>
+      <figure><img src="img/tfl/domino-closure.png" width="583" height="845" loading="lazy" alt="DOMINO simulator: a break between Oxford Circus and Green Park closes the line from Warren Street to Victoria."><figcaption>DOMINO: one break, Warren Street to Victoria closes.</figcaption></figure>
+      <figure class="span"><img src="img/tfl/closure-steps.png" width="1800" height="578" loading="lazy" alt="Five panels: a rail breaks between Vauxhall and Stockwell; the closure walks south to Brixton, the end of the line, then north to Victoria, where trains can turn back."><figcaption>The closure algorithm: a break spreads in both directions until trains can turn back.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="chicago">
+    <div>
+      <h2><a href="#chicago">Does nightlife predict hit-and-runs?</a></h2>
+      <p class="meta">Data Science for Spatial Systems / UCL CASA / 2026</p>
+      <p class="insight">Barely. Across nearly 219,000 Chicago crashes, nightlife density ranks only 15th of 53 features. What predicts a driver fleeing is the chance to get away: no witnesses, an unidentifiable vehicle, the small hours.</p>
+      <ul class="tags"><li class="stat">machine learning</li><li class="stat">regression</li><li class="geo">spatial statistics</li></ul>
+      <ul class="tags tech-row"><li class="tech">LightGBM</li><li class="tech">SHAP</li><li class="tech">Local Moran's I</li><li class="tech">stratified CV</li></ul>
+      <ul class="links"><li><a href="https://github.com/casagochman/chicago-hit-and-run">code</a></li></ul>
+    </div>
+    <div class="figs p">
+      <figure><img src="img/chicago/nightlife-map.jpg" width="1088" height="1200" loading="lazy" alt="Map of Chicago hit-and-run crashes coloured by the number of bars within one kilometre, brightest in the Loop."><figcaption>Hit-and-runs by local nightlife density.</figcaption></figure>
+      <figure><img src="img/chicago/shap.png" width="898" height="674" loading="lazy" alt="SHAP feature importance: driver age and unknown vehicle use rank highest; nightlife density is 15th of the 53 features."><figcaption>SHAP, top 15 of 53 features: nightlife density is 15th.</figcaption></figure>
+      <figure><img src="img/chicago/recall-map.png" width="874" height="931" loading="lazy" alt="Map of Chicago police beats coloured by how often the model catches a hit-and-run; almost every beat is above 0.9."><figcaption>Recall by police beat: the model works across the whole city.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="lasvegas">
+    <div>
+      <h2><a href="#lasvegas">Las Vegas Turf Tracker</a></h2>
+      <p class="meta">Building Spatial Applications / UCL CASA / 2026 / group project</p>
+      <p class="insight">Las Vegas is ripping out lawns to save Colorado River water, and residents have taken the water authority to court over the effects. A live Earth Engine dashboard puts green cover, surface heat and water use side by side for every census tract.</p>
+      <p class="meta">My part: the interactive dashboard and the water-use (evapotranspiration) processing.</p>
+      <ul class="tags"><li class="geo">remote sensing</li><li class="geo">spatial web apps</li></ul>
+      <ul class="tags tech-row"><li class="tech">Google Earth Engine</li><li class="tech">Sentinel-2</li><li class="tech">Landsat 8 LST</li><li class="tech">OpenET</li><li class="tech">spectral mixture analysis</li></ul>
+      <ul class="links">
+        <li><a href="https://project-ba3da252-127d-4b0d-bf0.projects.earthengine.app/view/turf-tracker">live app</a></li>
+        <li><a href="https://yxing82.github.io/CASA0025_Final_Project">write-up</a></li>
+      </ul>
+    </div>
+    <div class="figs l">
+      <figure><img src="img/lasvegas/turf-tracker-app.jpg" width="1536" height="703" loading="lazy" alt="The Turf Tracker app: a split map of the Las Vegas Valley comparing green cover in June 2020 and June 2023."><figcaption>Swipe view: green cover, June 2020 against June 2023.</figcaption></figure>
+      <figure><img src="img/lasvegas/what-changed.jpg" width="385" height="282" loading="lazy" alt="Dashboard panel for a selected tract: green space change −6.1% (15.3 acres), surface temperature −0.1 °C, vegetation fraction −0.015."><figcaption>Per-tract summary of what changed.</figcaption></figure>
+      <figure><img src="img/lasvegas/distributions.jpg" width="385" height="236" loading="lazy" alt="Histogram comparing vegetation cover in June 2020 and June 2023 for a selected tract."><figcaption>Vegetation cover in one tract, before and after.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="roman">
+    <div>
+      <h2><a href="#roman">Do Roman roads still shape wealth?</a></h2>
+      <p class="meta">Quantitative Methods / UCL CASA / 2026</p>
+      <p class="insight">Across 6,856 English neighbourhoods there is no single answer. Along the A1 and in Brighton, Roman centrality strongly predicts income today. In Bristol and Leicester the effect reverses: early connectivity became a lock-in.</p>
+      <div class="eq-inline">
+        <math display="block" aria-label="y i equals beta zero at u i v i, plus the sum over k of beta k at u i v i times x i k, plus epsilon i">
+          <mrow>
+            <msub><mi>y</mi><mi>i</mi></msub><mo>=</mo>
+            <msub><mi>β</mi><mn>0</mn></msub><mo stretchy="false">(</mo><msub><mi>u</mi><mi>i</mi></msub><mo>,</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false">)</mo>
+            <mo>+</mo><munder><mo>∑</mo><mi>k</mi></munder>
+            <msub><mi>β</mi><mi>k</mi></msub><mo stretchy="false">(</mo><msub><mi>u</mi><mi>i</mi></msub><mo>,</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false">)</mo>
+            <msub><mi>x</mi><mrow><mi>i</mi><mi>k</mi></mrow></msub>
+            <mo>+</mo><msub><mi>ε</mi><mi>i</mi></msub>
+          </mrow>
+        </math>
+        <p>Every coefficient depends on location (u<sub>i</sub>, v<sub>i</sub>), which is how the effect can flip between places.</p>
+      </div>
+      <ul class="tags"><li class="stat">regression</li><li class="geo">spatial statistics</li><li class="net">network science</li></ul>
+      <ul class="tags tech-row"><li class="tech">GWR</li><li class="tech">OLS</li><li class="tech">distance decay</li><li class="tech">Itiner-e</li></ul>
+      <ul class="links"><li><a href="https://github.com/casagochman/invisible_skeleton_roman_roads">code &amp; article</a></li></ul>
+    </div>
+    <div class="figs p">
+      <figure><img src="img/roman/local-effect-map.jpg" width="1040" height="1300" loading="lazy" alt="Map of England showing local Roman road coefficients: positive in the east and along the A1, negative around Bristol and Leicester."><figcaption>Where Roman roads still matter (geographically weighted regression).</figcaption></figure>
+      <figure><img src="img/roman/roman-legacy-map.jpg" width="919" height="599" loading="lazy" alt="Southern England shaded by Roman centrality, darkest around London, with the Roman road network drawn on top."><figcaption>Roman centrality, from road junctions with distance decay.</figcaption></figure>
+      <figure><img src="img/roman/roads-vs-income.jpg" width="1500" height="1350" loading="lazy" alt="Two maps of England side by side: Roman road centrality, highest around London and the south-east, and average household income in 2023."><figcaption>Roman centrality (left) and income in 2023 (right).</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="abm">
+    <div>
+      <h2><a href="#abm">The autonomous vehicle trap</a></h2>
+      <p class="meta">Agent-Based Modelling / UCL CASA / 2026</p>
+      <p class="insight">Make self-driving cars comfortable enough and riders leave the bus, service gets cut, and more riders leave. The system tips into collapse and stays there; a large enough subsidy can bring riders back. Nothing in the code forces the lock-in. It emerges.</p>
+      <ul class="tags"><li class="sim">agent-based models</li></ul>
+      <ul class="tags tech-row"><li class="tech">NetLogo</li><li class="tech">binary logit</li><li class="tech">Mohring effect</li><li class="tech">Downs–Thomson paradox</li></ul>
+      <ul class="links"><li><a href="papers/abm-av-trap-gochman.pdf">pdf</a></li></ul>
+    </div>
+    <div class="equation">
+      <math display="block" aria-label="P of AV equals one over one plus e to the minus beta times U AV minus U bus">
+        <mrow><mi>P</mi><mo stretchy="false">(</mo><mtext>AV</mtext><mo stretchy="false">)</mo><mo>=</mo>
+          <mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>β</mi><mo stretchy="false">(</mo><msub><mi>U</mi><mtext>AV</mtext></msub><mo>−</mo><msub><mi>U</mi><mtext>bus</mtext></msub><mo stretchy="false">)</mo></mrow></msup></mrow></mfrac>
+        </mrow>
+      </math>
+      <p>Each of 100 commuters chooses bus or self-driving car every day. Bus frequency follows ridership, so every choice feeds the next.</p>
+    </div>
+  </article>
+
+  <article class="entry" id="underground">
+    <div>
+      <h2><a href="#underground">Which Tube stations can London least afford to lose?</a></h2>
+      <p class="meta">Urban Simulation, part 1 / UCL CASA / 2026</p>
+      <p class="insight">It depends what you measure. With five hubs already closed, removing West Hampstead cuts 148 stations off the network in one step. Close Waterloo and nothing disconnects, but 67,000 morning trips need a new route: east to Southwark, west to Embankment.</p>
+      <ul class="tags"><li class="net">network science</li><li class="net">graph &amp; search algorithms</li><li class="sim">failure simulation</li></ul>
+      <ul class="tags tech-row"><li class="tech">betweenness</li><li class="tech">eigenvector</li><li class="tech">delta centrality</li><li class="tech">targeted removal</li><li class="tech">OSMnx routing</li></ul>
+      <ul class="links"><li><a href="papers/urban-simulation-gochman.pdf">pdf</a></li></ul>
+    </div>
+    <div class="figs l">
+      <figure><img src="img/underground/west-hampstead.png" width="1600" height="1251" loading="lazy" alt="The Underground network just before West Hampstead is removed, coloured by the components it splits into: 227 stations in one, 147 in another."><figcaption>Five hubs closed: removing West Hampstead next breaks the network apart.</figcaption></figure>
+      <figure><img src="img/underground/waterloo-alternatives.png" width="1600" height="781" loading="lazy" alt="Map of the best alternative station for Waterloo passengers by destination: Southwark for the City and Canary Wharf, Embankment for the West End."><figcaption>Waterloo closed: the best station to walk to, per destination.</figcaption></figure>
+      <figure><img src="img/underground/targeted-removal.png" width="1600" height="855" loading="lazy" alt="Line chart of the network's largest connected component as top stations are removed; betweenness removal collapses it at step 6."><figcaption>Targeted removal: the cliff at step 6.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="supermarket">
+    <div>
+      <h2><a href="#supermarket">Location intelligence: where should a new supermarket go?</a></h2>
+      <p class="meta">Urban Simulation, part 2 / UCL CASA / 2026</p>
+      <p class="insight">Of two sites in Havering, the one near where people live beats the one in the supermarket gap, at either store size. Double transport costs and its lead grows.</p>
+      <ul class="tags"><li class="sim">spatial interaction models</li><li class="stat">regression</li></ul>
+      <ul class="tags tech-row"><li class="tech">gravity model</li><li class="tech">Poisson regression</li><li class="tech">Geolytix</li><li class="tech">Census 2021</li></ul>
+      <ul class="links"><li><a href="papers/urban-simulation-gochman.pdf">pdf</a></li></ul>
+    </div>
+    <div class="figs p">
+      <figure><img src="img/supermarket/grocery-distance.jpg" width="770" height="773" loading="lazy" alt="Havering's street network on black with output areas coloured by distance to the nearest grocery store, yellow where close."><figcaption>Output areas by distance to the nearest grocery.</figcaption></figure>
+      <figure><img src="img/supermarket/coverage.png" width="1600" height="812" loading="lazy" alt="Two maps of Havering: distance to the nearest supermarket and population per output area, with candidate sites A and B."><figcaption>Distance to the nearest store, and where people live.</figcaption></figure>
+      <figure><img src="img/supermarket/inflow.png" width="1000" height="625" loading="lazy" alt="Bar chart of predicted trips to sites A and B for small and large stores; A attracts more in both."><figcaption>Predicted trips per site and store size.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="entry" id="halma">
+    <div>
+      <h2><a href="#halma">Which search algorithm plays Halma best?</a></h2>
+      <p class="meta">Introduction to AI / Hebrew University / 2020 / group project</p>
+      <p class="insight">Minimax, alpha-beta and Monte Carlo tree search agents for a board game with ~10³⁴ positions. Search optimisations cut the time per move from 500 seconds to 2 (depth 3, 8×8 board).</p>
+      <ul class="tags"><li class="net">graph &amp; search algorithms</li></ul>
+      <ul class="tags tech-row"><li class="tech">minimax</li><li class="tech">alpha-beta pruning</li><li class="tech">MCTS</li><li class="tech">Expectimax</li></ul>
+      <ul class="links"><li><a href="papers/halma-ai.pdf">pdf</a></li><li><a href="https://github.com/gochman/halma_ai">code</a></li></ul>
+    </div>
+    <div class="figs pair">
+      <figure><img src="img/halma/heatmap.png" width="390" height="330" loading="lazy" alt="Heatmap of board-square scores used by a Halma evaluation heuristic, brightest towards the goal corner."><figcaption>A heuristic that scores each square on the way to the goal.</figcaption></figure>
+      <figure><img src="img/halma/move-time.png" width="640" height="370" loading="lazy" alt="Line chart of average time per move against Monte Carlo tree search iterations, rising sharply after 2,000 iterations."><figcaption>Time per move against tree-search iterations.</figcaption></figure>
+    </div>
+  </article>
+
+</main>
+
+<footer class="wrap">
+  <ul class="contact">
+    <li><a href="https://github.com/casagochman">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/yoavgochman">LinkedIn</a></li>
+    <li><a href="mailto:gochman6@gmail.com">gochman6@gmail.com</a></li>
+  </ul>
+  <p>Yoav Gochman / London</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="js/graph.js"></script>
+<script>
+  (function () {
+    var btn = document.querySelector(".theme-toggle");
+    var root = document.documentElement;
+    function label() { btn.textContent = root.getAttribute("data-theme") === "dark" ? "light" : "dark"; }
+    label();
+    btn.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") !== "dark";
+      if (dark) root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+      try { localStorage.setItem("theme-v2", dark ? "dark" : "light"); } catch (e) {}
+      label();
+    });
+  })();
+</script>
+</body>
+</html>
