@@ -1,6 +1,6 @@
 # Yoav Gochman
 
-> Spatial data scientist and software engineer based in London. Uses applied research and network science to answer spatial questions about cities and how people move through them. MSc Urban Spatial Science (Distinction), UCL Centre for Advanced Spatial Analysis (CASA); BSc Computer Science, Hebrew University of Jerusalem; five years of software engineering at Taboola.
+> Spatial data scientist and software engineer based in London. Curious about the complex systems behind everyday city life, and uses data science to make sense of them. MSc Urban Spatial Science (Distinction), UCL Centre for Advanced Spatial Analysis (CASA); BSc Computer Science, Hebrew University of Jerusalem; five years of software engineering at Taboola.
 
 Methods: network science, graph and search algorithms, failure simulation, machine learning (SHAP), spatial statistics (GWR, Local Moran's I), remote sensing (Google Earth Engine), agent-based modelling (NetLogo), spatial interaction (gravity) models, spatial web apps.
 
