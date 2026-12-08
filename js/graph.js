@@ -202,7 +202,7 @@
   sim.on("tick", draw);
 
   // after the settle, every node drifts a few pixels around its resting place, each on its own slow cycle
-  let drifting = false, paused = false, dragging = false;
+  let drifting = false, paused = false, dragging = false, offset = 0, settleTimer = null;
   nodes.forEach((d, i) => {
     d.ax = 4 + (i % 5);                 // amplitude, px
     d.ay = 3 + ((i * 3) % 5);
@@ -214,7 +214,7 @@
   function drift() {
     if (reduce || drifting) return;
     drifting = true;
-    let offset = 0, last = 0;
+    let last = 0;
     d3.timer((elapsed) => {
       const dt = elapsed - last; last = elapsed;
       if (paused || dragging) return;
@@ -227,12 +227,26 @@
     });
   }
 
-  // dragging a node nudges the network; it settles again on release
+  // dragging a tile rearranges the network: the tile stays where it is dropped,
+  // its neighbours settle around it, and the new arrangement becomes home
+  function rehome() {
+    nodes.forEach((d) => {
+      clamp(d);
+      // subtract the current drift offset so the drift resumes without a jump
+      d.homeX = d.x - d.ax * Math.sin(offset * d.wx + d.px);
+      d.homeY = d.y - d.ay * Math.sin(offset * d.wy + d.py);
+    });
+    sim.force("homeX").x((d) => d.homeX);
+    sim.force("homeY").y((d) => d.homeY);
+  }
   projSel.call(d3.drag()
-    .on("start", (e, d) => { dragging = true; if (!e.active) sim.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
+    .on("start", (e, d) => { clearTimeout(settleTimer); dragging = true; if (!e.active) sim.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
     .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
-    .on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; setTimeout(() => { sim.stop(); dragging = false; }, 1200); }));
-  // after a drag the network relaxes back towards its solved layout
+    .on("end", (e, d) => {
+      if (!e.active) sim.alphaTarget(0);
+      // keep the dropped tile pinned while its neighbours settle, then make the layout home
+      settleTimer = setTimeout(() => { sim.stop(); rehome(); d.fx = null; d.fy = null; dragging = false; }, 1200);
+    }));
   sim.force("homeX", d3.forceX((d) => d.homeX).strength(0.08)).force("homeY", d3.forceY((d) => d.homeY).strength(0.08));
 
   // highlight a project's methods and open its figure strip
