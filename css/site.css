@@ -171,15 +171,18 @@ img { display: block; max-width: 100%; height: auto; }
 .links a { text-decoration: none; }
 .links a:hover { text-decoration: underline; }
 
+/* mosaic: column widths follow the images' aspect ratios, so images side by
+   side share one height; a portrait lead stretches to the height of the
+   stack beside it (object-fit trims the little that is left over) */
 .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; align-items: start; margin: 0; }
 .figs figure { margin: 0; }
-.figs img { width: 100%; height: auto; border: 1px solid var(--rule); background: var(--paper); }
+.figs img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: var(--paper); }
 .figs figcaption { font-size: 0.7rem; color: var(--ink-2); margin-top: 0.3rem; line-height: 1.45; }
 /* landscape lead: full width, the rest side by side below */
 .figs.l figure:first-child { grid-column: 1 / -1; }
-/* portrait lead: left column, the rest stacked beside it */
-.figs.p { grid-template-columns: 1.15fr 1fr; }
-.figs.p figure:first-child { grid-row: span 2; }
+/* portrait lead: left column spanning the two stacked on the right */
+.figs.p figure:first-child { grid-row: span 2; align-self: stretch; display: flex; flex-direction: column; }
+.figs.p figure:first-child img { flex: 1 1 0; min-height: 0; object-fit: cover; }
 
 .equation { margin: 0; padding: clamp(1.5rem, 4vw, 3rem); background: var(--paper); border: 1px solid var(--rule); align-self: start; }
 .equation math { font-size: clamp(1.25rem, 2.6vw, 2rem); }
@@ -203,8 +206,9 @@ footer .contact { justify-content: flex-start; color: var(--ink); margin-bottom:
   .strip.is-open { display: block; }
 }
 @media (max-width: 520px) {
-  .figs, .figs.p { grid-template-columns: 1fr; }
-  .figs.p figure:first-child { grid-row: auto; }
+  .figs, .figs.p, .figs.tfl, .figs.pair, .figs.l { grid-template-columns: 1fr !important; }
+  .figs.p figure:first-child { grid-row: auto; display: block; }
+  .figs.p figure:first-child img { flex: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
@@ -235,12 +239,9 @@ footer .contact { justify-content: flex-start; color: var(--ink); margin-bottom:
 :root[data-theme="dark"] .strip { box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.7); }
 html { transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out); }
 
-.figs.tfl { grid-template-columns: 1.7fr 1fr; }
-.figs.tfl figure:nth-child(2) img { max-height: 30rem; object-fit: contain; }
+.figs.tfl { grid-template-columns: 1.22fr 0.69fr; }
 .figs.tfl .span { grid-column: 1 / -1; }
-@media (max-width: 520px) { .figs.tfl { grid-template-columns: 1fr; } }
-.figs.pair { align-items: end; }
-.figs.pair img { width: auto; max-width: 100%; max-height: 16rem; }
+.figs.pair { grid-template-columns: 1.18fr 1.73fr; }
 .eq-inline { margin: 0 0 1.1rem; padding: 0.9rem 1rem; border: 1px solid var(--rule); background: var(--paper); }
 .eq-inline math { font-size: 1.15rem; }
 .eq-inline p { margin: 0.5rem 0 0; font-size: var(--step--1); color: var(--ink-2); font-stretch: 85%; }

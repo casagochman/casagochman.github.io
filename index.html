@@ -247,13 +247,12 @@
   <article class="entry" id="chicago">
     <div>
       <h2><a href="#chicago">Does nightlife predict hit-and-runs?</a></h2>
-      <p class="meta">Data Science for Spatial Systems / UCL CASA / 2026</p>
       <p class="insight">Barely. Across nearly 219,000 Chicago crashes, nightlife density ranks only 15th of 53 features. What predicts a driver fleeing is the chance to get away: no witnesses, an unidentifiable vehicle, the small hours.</p>
       <ul class="tags"><li class="stat">machine learning</li><li class="stat">regression</li><li class="geo">spatial statistics</li></ul>
       <ul class="tags tech-row"><li class="tech">LightGBM</li><li class="tech">SHAP</li><li class="tech">Local Moran's I</li><li class="tech">stratified CV</li></ul>
       <ul class="links"><li><a href="https://github.com/casagochman/chicago-hit-and-run">code</a></li></ul>
     </div>
-    <div class="figs p">
+    <div class="figs p" style="grid-template-columns:1.9fr 1fr">
       <figure><img src="img/chicago/nightlife-map.webp" width="1088" height="1200" loading="lazy" alt="Map of Chicago hit-and-run crashes coloured by the number of bars within one kilometre, brightest in the Loop."><figcaption>Hit-and-runs by local nightlife density.</figcaption></figure>
       <figure><img src="img/chicago/shap.webp" width="898" height="674" loading="lazy" alt="SHAP feature importance: driver age and unknown vehicle use rank highest; nightlife density is 15th of the 53 features."><figcaption>SHAP, top 15 of 53 features: nightlife density is 15th.</figcaption></figure>
       <figure><img src="img/chicago/recall-map.webp" width="874" height="931" loading="lazy" alt="Map of Chicago police beats coloured by how often the model catches a hit-and-run; almost every beat is above 0.9."><figcaption>Recall by police beat: the model works across the whole city.</figcaption></figure>
@@ -263,7 +262,7 @@
   <article class="entry" id="lasvegas">
     <div>
       <h2><a href="#lasvegas">Las Vegas Turf Tracker</a></h2>
-      <p class="meta">Building Spatial Applications / UCL CASA / 2026 / group project</p>
+      <p class="meta">group project</p>
       <p class="insight">Las Vegas is ripping out lawns to save Colorado River water, and residents have taken the water authority to court over the effects. A live Earth Engine dashboard puts green cover, surface heat and water use side by side for every census tract.</p>
       <p class="meta">My part: the interactive dashboard and the water-use (evapotranspiration) processing.</p>
       <ul class="tags"><li class="geo">remote sensing</li><li class="geo">spatial web apps</li></ul>
@@ -273,7 +272,7 @@
         <li><a href="https://yxing82.github.io/CASA0025_Final_Project">write-up</a></li>
       </ul>
     </div>
-    <div class="figs l">
+    <div class="figs l" style="grid-template-columns:1.37fr 1.63fr">
       <figure><img src="img/lasvegas/turf-tracker-app.webp" width="1536" height="703" loading="lazy" alt="The Turf Tracker app: a split map of the Las Vegas Valley comparing green cover in June 2020 and June 2023."><figcaption>Swipe view: green cover, June 2020 against June 2023.</figcaption></figure>
       <figure><img src="img/lasvegas/what-changed.webp" width="385" height="282" loading="lazy" alt="Dashboard panel for a selected tract: green space change −6.1% (15.3 acres), surface temperature −0.1 °C, vegetation fraction −0.015."><figcaption>Per-tract summary of what changed.</figcaption></figure>
       <figure><img src="img/lasvegas/distributions.webp" width="385" height="236" loading="lazy" alt="Histogram comparing vegetation cover in June 2020 and June 2023 for a selected tract."><figcaption>Vegetation cover in one tract, before and after.</figcaption></figure>
@@ -283,7 +282,6 @@
   <article class="entry" id="roman">
     <div>
       <h2><a href="#roman">Do Roman roads still shape wealth?</a></h2>
-      <p class="meta">Quantitative Methods / UCL CASA / 2026</p>
       <p class="insight">Across 6,856 English neighbourhoods there is no single answer. Along the A1 and in Brighton, Roman centrality strongly predicts income today. In Bristol and Leicester the effect reverses: early connectivity became a lock-in.</p>
       <div class="eq-inline">
         <math display="block" aria-label="y i equals beta zero at u i v i, plus the sum over k of beta k at u i v i times x i k, plus epsilon i">
@@ -302,7 +300,7 @@
       <ul class="tags tech-row"><li class="tech">GWR</li><li class="tech">OLS</li><li class="tech">distance decay</li><li class="tech">Itiner-e</li></ul>
       <ul class="links"><li><a href="https://github.com/casagochman/invisible_skeleton_roman_roads">code &amp; article</a></li></ul>
     </div>
-    <div class="figs p">
+    <div class="figs p" style="grid-template-columns:1.45fr 1fr">
       <figure><img src="img/roman/local-effect-map.webp" width="1040" height="1300" loading="lazy" alt="Map of England showing local Roman road coefficients: positive in the east and along the A1, negative around Bristol and Leicester."><figcaption>Where Roman roads still matter (geographically weighted regression).</figcaption></figure>
       <figure><img src="img/roman/roman-legacy-map.webp" width="919" height="599" loading="lazy" alt="Southern England shaded by Roman centrality, darkest around London, with the Roman road network drawn on top."><figcaption>Roman centrality, from road junctions with distance decay.</figcaption></figure>
       <figure><img src="img/roman/roads-vs-income.webp" width="1500" height="1350" loading="lazy" alt="Two maps of England side by side: Roman road centrality, highest around London and the south-east, and average household income in 2023."><figcaption>Roman centrality (left) and income in 2023 (right).</figcaption></figure>
@@ -330,13 +328,12 @@
   <article class="entry" id="underground">
     <div>
       <h2><a href="/underground/">Which Tube stations can London least afford to lose?</a></h2>
-      <p class="meta">Urban Simulation, part 1 / UCL CASA / 2026</p>
       <p class="insight">It depends what you measure. With five hubs already closed, removing West Hampstead cuts 148 stations off the network in one step. Close Waterloo and nothing disconnects, but 67,000 morning trips need a new route: east to Southwark, west to Embankment.</p>
       <ul class="tags"><li class="net">network science</li><li class="net">graph &amp; search algorithms</li><li class="sim">failure simulation</li></ul>
       <ul class="tags tech-row"><li class="tech">betweenness centrality</li><li class="tech">eigenvector centrality</li><li class="tech">delta centrality</li><li class="tech">targeted removal</li><li class="tech">OSMnx routing</li></ul>
       <ul class="links"><li><a href="/underground/">read more</a></li></ul>
     </div>
-    <div class="figs l">
+    <div class="figs l" style="grid-template-columns:2.05fr 1.87fr">
       <figure><img src="img/underground/west-hampstead.webp" width="1600" height="1251" loading="lazy" alt="The Underground network just before West Hampstead is removed, coloured by the components it splits into: 227 stations in one, 147 in another."><figcaption>Five hubs closed: removing West Hampstead next breaks the network apart.</figcaption></figure>
       <figure><img src="img/underground/waterloo-alternatives.webp" width="1600" height="781" loading="lazy" alt="Map of the best alternative station for Waterloo passengers by destination: Southwark for the City and Canary Wharf, Embankment for the West End."><figcaption>Waterloo closed: the best station to walk to, per destination.</figcaption></figure>
       <figure><img src="img/underground/targeted-removal.webp" width="1600" height="855" loading="lazy" alt="Line chart of the network's largest connected component as top stations are removed; betweenness removal collapses it at step 6."><figcaption>Targeted removal: the cliff at step 6.</figcaption></figure>
@@ -346,13 +343,12 @@
   <article class="entry" id="supermarket">
     <div>
       <h2><a href="/supermarket/">Location intelligence: where should a new supermarket go?</a></h2>
-      <p class="meta">Urban Simulation, part 2 / UCL CASA / 2026</p>
       <p class="insight">Of two sites in Havering, the one near where people live beats the one in the supermarket gap, at either store size. Double transport costs and its lead grows.</p>
       <ul class="tags"><li class="sim">spatial interaction models</li><li class="stat">regression</li></ul>
       <ul class="tags tech-row"><li class="tech">gravity model</li><li class="tech">Poisson regression</li><li class="tech">Geolytix</li><li class="tech">Census 2021</li></ul>
       <ul class="links"><li><a href="/supermarket/">read more</a></li></ul>
     </div>
-    <div class="figs p">
+    <div class="figs p" style="grid-template-columns:1.25fr 1fr">
       <figure><img src="img/supermarket/grocery-distance.webp" width="770" height="773" loading="lazy" alt="Havering's street network on black with output areas coloured by distance to the nearest grocery store, yellow where close."><figcaption>Output areas by distance to the nearest grocery.</figcaption></figure>
       <figure><img src="img/supermarket/coverage.webp" width="1600" height="812" loading="lazy" alt="Two maps of Havering: distance to the nearest supermarket and population per output area, with candidate sites A and B."><figcaption>Distance to the nearest store, and where people live.</figcaption></figure>
       <figure><img src="img/supermarket/inflow.webp" width="1000" height="625" loading="lazy" alt="Bar chart of predicted trips to sites A and B for small and large stores; A attracts more in both."><figcaption>Predicted trips per site and store size.</figcaption></figure>
@@ -362,7 +358,7 @@
   <article class="entry" id="halma">
     <div>
       <h2><a href="#halma">Which search algorithm plays Halma best?</a></h2>
-      <p class="meta">Introduction to AI / Hebrew University / 2020 / group project</p>
+      <p class="meta">group project</p>
       <p class="insight">Minimax, alpha-beta and Monte Carlo tree search agents for a board game with ~10³⁴ positions. Search optimisations cut the time per move from 500 seconds to 2 (depth 3, 8×8 board).</p>
       <ul class="tags"><li class="net">graph &amp; search algorithms</li></ul>
       <ul class="tags tech-row"><li class="tech">minimax</li><li class="tech">alpha-beta pruning</li><li class="tech">MCTS</li><li class="tech">Expectimax</li></ul>
