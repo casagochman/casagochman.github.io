@@ -91,7 +91,7 @@
   const compact = width < 640;
   const TILE_W = compact ? 84 : 128, TILE_H = compact ? 62 : 92;
   // the dissertation leads, then the three biggest projects, then the rest
-  const WEIGHT = { tfl: 1.5, lasvegas: 1.2, roman: 1.2, chicago: 1.2 };
+  const WEIGHT = { tfl: 1.7, lasvegas: 1.2, roman: 1.2, chicago: 1.2 };
   nodes.forEach((d) => {
     const w = d.kind === "project" ? (WEIGHT[d.id] || 0.9) : 1;
     d.tw = Math.round(TILE_W * w); d.th = Math.round(TILE_H * w);

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When one broken rail closes a whole section / Yoav Gochman</title>
+  <meta name="description" content="MSc dissertation with Transport for London: modelling how a single rail failure closes track to the nearest turn-back point, and how that changes which segments of London's rail network matter most.">
+  <link rel="canonical" href="https://yoavgochman.com/tfl/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yoavgochman.com/tfl/">
+  <meta property="og:title" content="When one broken rail closes a whole section / Yoav Gochman">
+  <meta property="og:description" content="How a single rail failure spreads to the nearest turn-back point, and what that means for ranking critical track in London.">
+  <meta property="og:image" content="https://yoavgochman.com/img/og.jpg">
+  <link rel="preload" href="/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme-v2"); } catch (e) {}
+      var q = /[?&]theme=(dark|light)/.exec(location.search); if (q) saved = q[1];
+      if (saved ? saved === "dark" : true) document.documentElement.setAttribute("data-theme", "dark");
+    })();
+  </script>
+</head>
+<body>
+
+<header class="wrap page-head">
+  <button class="theme-toggle" type="button" aria-label="Switch colour theme">light</button>
+  <p class="back"><a href="/#tfl">← all projects</a></p>
+  <h1>When one broken rail closes a whole section</h1>
+  <p class="sub">Dependent link failures and the criticality of London's rail network</p>
+  <p class="meta">MSc dissertation / in collaboration with Transport for London / 2026</p>
+  <p class="meta">Journal paper in preparation with Prof. Elsa Arcaute (UCL CASA).</p>
+  <ul class="tags"><li class="net">network science</li><li class="net">graph &amp; search algorithms</li><li class="sim">failure simulation</li><li class="geo">spatial web apps</li></ul>
+  <ul class="tags tech-row"><li class="tech">multilayer graph</li><li class="tech">delta centrality</li><li class="tech">turn-back points</li><li class="tech">failure–recovery simulation</li><li class="tech">OD demand</li></ul>
+</header>
+
+<main class="wrap page">
+
+  <section>
+    <h2>Abstract</h2>
+    <p class="lead">Traditional network-science methods rank links by removing them one at a time and measuring the performance lost; applied to infrastructure, the resulting ranking guides where operators invest. It rests on the assumption that a failure stays where it started. On a railway that assumption fails: trains reverse only where the infrastructure allows, so one broken rail closes track outward to the nearest point a train can turn back, and rankings built on single-link removal may misjudge which links matter.</p>
+    <p>To measure this, London's rail network is modelled as a multilayer graph of 382 stations across 18 lines, its Turn-back Points are compiled from track-layout diagrams, and an algorithm takes those locations as its only operational input to derive the section a break closes. All 461 track segments are evaluated twice: as an isolated link failure, and as the closure that failure triggers.</p>
+    <p>Accounting for dependency leaves a much larger share of the network carrying meaningful criticality: the two rankings agree only moderately (Spearman ρ = 0.560), criticality under the closure model rises with how far the closure extends (ρ = 0.799), and single-link removal understates the median segment's criticality by a factor of 2.4. The gap widens as damage accumulates: in a failure-and-recovery simulation, cumulative performance lost runs 1.8–2.5 times higher under the closure model, and beyond a threshold scale of disruption repairs no longer keep pace with the damage.</p>
+    <p>Each closure is then set against TfL's AM-peak origin–destination demand, separating journeys left with no route from journeys that take longer: stranding concentrates where a single line is the only route in, sparing west London, while delay peaks in the central interchange zone. Resilience planning should therefore assess operational topology rather than physical track alone, and the segments ranked most critical by each passenger harm form a ready-made priority list.</p>
+  </section>
+
+  <section>
+    <h2>Figures</h2>
+    <div class="gallery">
+        <figure class="wide"><a href="/img/tfl/closure-steps.webp"><img src="/img/tfl/closure-steps.webp" width="1200" height="385" loading="lazy" alt="Five panels: a rail breaks between Vauxhall and Stockwell; the closure walks south to Brixton, the end of the line, then north to Victoria, where trains can turn back."></a><figcaption>The closure algorithm: a break between Vauxhall and Stockwell spreads in both directions until trains can turn back.</figcaption></figure>
+      <div class="row" style="grid-template-columns:1.28fr 1.10fr 0.69fr">
+        <figure><a href="/img/tfl/multilayer-3d.webp"><img src="/img/tfl/multilayer-3d.webp" width="900" height="701" loading="lazy" alt="London's rail network as a multilayer graph, one layer per line, with interchange edges linking the same station across lines."></a><figcaption>The multilayer graph: 382 stations across 18 lines.</figcaption></figure>
+        <figure><a href="/img/tfl/scenarios.webp"><img src="/img/tfl/scenarios.webp" width="995" height="901" loading="lazy" alt="Diagram of one seed, a break between Sloane Square and South Kensington: link failure withdraws 4 directed edges; the dependency cascade withdraws 20 across five stretches of track."></a><figcaption>One seed under both scenarios. Turn-back dependency turns a four-edge failure into a twenty-edge one.</figcaption></figure>
+        <figure><a href="/img/tfl/domino-closure.webp"><img src="/img/tfl/domino-closure.webp" width="583" height="845" loading="lazy" alt="DOMINO simulator: a break between Oxford Circus and Green Park closes the line from Warren Street to Victoria."></a><figcaption>DOMINO: Oxford Circus to Green Park breaks; Warren Street to Victoria closes.</figcaption></figure>
+      </div>
+      <div class="row" style="grid-template-columns:1.13fr 1.22fr 1.10fr">
+        <figure><a href="/img/tfl/rank-scatter.webp"><img src="/img/tfl/rank-scatter.webp" width="1050" height="929" loading="lazy" alt="Scatter of each segment's rank under link failure against its rank under the closure model, a loose cloud off the diagonal, Spearman rho 0.560."></a><figcaption>Rank 1 is most critical on both axes. The two rankings form a loose cloud well off the identical-ranking diagonal. Colour shows how far each seed's closure spreads, and position in the cascade ranking follows it closely.</figcaption></figure>
+        <figure><a href="/img/tfl/amplification-map-wide.webp"><img src="/img/tfl/amplification-map-wide.webp" width="1200" height="980" loading="lazy" alt="Map of London's rail network with segments coloured by how much the closure model amplifies their criticality; the darkest lines run through north and east London."></a><figcaption>How much each segment's criticality grows once closures spread, A(e) = Δcascade / Δlink.</figcaption></figure>
+        <figure><a href="/img/tfl/network-snapshot.webp"><img src="/img/tfl/network-snapshot.webp" width="1200" height="1090" loading="lazy" alt="Eight network maps in two columns, link failure and dependency cascade, at 16, 32, 64 and 128 failures; the cascade column thins to a sparse skeleton."></a><figcaption>Network state as disruption grows: at K = 128 the dependency cascade network has fragmented into a sparse skeleton (0.08), while link failure at the same K remains more intact (0.34).</figcaption></figure>
+      </div>
+      <div class="row" style="grid-template-columns:1fr 1fr">
+        <figure><a href="/img/tfl/stranding-map.webp"><img src="/img/tfl/stranding-map.webp" width="1200" height="608" loading="lazy" alt="Network map with the ten segments that strand the most passengers highlighted, on the outer branches to the north, south and east."></a><figcaption>The ten segments with the highest unsatisfied demand. Stranding concentrates on the outer branches to the north, south and east, leaving the west clear.</figcaption></figure>
+        <figure><a href="/img/tfl/rerouting-map.webp"><img src="/img/tfl/rerouting-map.webp" width="1200" height="608" loading="lazy" alt="Network map with the ten segments that cost the most passenger-minutes highlighted, clustered near the centre."></a><figcaption>The ten segments with the highest rerouting cost. Several cluster near the network's dense central interchange zone, unlike unsatisfied demand's spread across outer branches.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Read more</h2>
+    <div class="cards two">
+      <div class="card"><p class="k"><a href="/papers/dissertation-gochman-2026.pdf">Full dissertation →</a></p><p>The complete thesis as a PDF: methods, results and discussion.</p></div>
+      <div class="card"><p class="k"><a href="https://casagochman.github.io/domino_demo/">DOMINO simulator →</a></p><p>Break a rail anywhere on the network and watch which section closes.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><a href="/#tfl">← all projects</a></p>
+  <p>Yoav Gochman</p>
+</footer>
+<script>
+  (function () {
+    var btn = document.querySelector(".theme-toggle");
+    var root = document.documentElement;
+    function label() { btn.textContent = root.getAttribute("data-theme") === "dark" ? "light" : "dark"; }
+    label();
+    btn.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") !== "dark";
+      if (dark) root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+      try { localStorage.setItem("theme-v2", dark ? "dark" : "light"); } catch (e) {}
+      label();
+    });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b47836fbdda4e2982712ac9380b62eb"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
