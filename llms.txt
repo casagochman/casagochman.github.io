@@ -10,9 +10,9 @@ Methods: network science, graph and search algorithms, failure simulation, machi
 - [Does nightlife predict hit-and-runs?](https://yoavgochman.com/#chicago): across nearly 219,000 Chicago crashes, nightlife density ranks 15th of 53 features; the chance to get away predicts fleeing. [Code](https://github.com/casagochman/chicago-hit-and-run)
 - [Las Vegas Turf Tracker](https://yoavgochman.com/#lasvegas): group project; a live Google Earth Engine dashboard of green cover, surface heat and water use per census tract. Yoav built the dashboard and the evapotranspiration processing. [Project site](https://yxing82.github.io/CASA0025_Final_Project)
 - [Do Roman roads still shape wealth?](https://yoavgochman.com/#roman): geographically weighted regression across 6,856 English neighbourhoods; Roman centrality predicts income along the A1 and in Brighton, and the effect reverses in Bristol and Leicester. [Code and article](https://github.com/casagochman/invisible_skeleton_roman_roads)
-- [The autonomous vehicle trap](https://yoavgochman.com/#abm): agent-based model in which comfortable self-driving cars pull riders off buses until public transport tips into collapse. [PDF](https://yoavgochman.com/papers/abm-av-trap-gochman.pdf)
-- [Which Tube stations can London least afford to lose?](https://yoavgochman.com/#underground): London Underground vulnerability under targeted station removal. [PDF](https://yoavgochman.com/papers/urban-simulation-gochman.pdf)
-- [Location intelligence: where should a new supermarket go?](https://yoavgochman.com/#supermarket): spatial interaction model comparing two candidate sites in Havering, London. [PDF](https://yoavgochman.com/papers/urban-simulation-gochman.pdf)
+- [The autonomous vehicle trap](https://yoavgochman.com/abm/): agent-based model in which comfortable self-driving cars pull riders off buses until public transport tips into collapse.
+- [Which Tube stations can London least afford to lose?](https://yoavgochman.com/underground/): London Underground vulnerability under targeted station removal, passenger-weighted centrality, and rerouting after a Waterloo closure.
+- [Location intelligence: where should a new supermarket go?](https://yoavgochman.com/supermarket/): spatial interaction model comparing two candidate sites in Havering, London.
 - [Which search algorithm plays Halma best?](https://yoavgochman.com/#halma): group project; minimax, alpha-beta and Monte Carlo tree search agents. [PDF](https://yoavgochman.com/papers/halma-ai.pdf), [code](https://github.com/gochman/halma_ai)
 
 ## Contact

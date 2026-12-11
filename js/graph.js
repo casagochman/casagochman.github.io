@@ -21,7 +21,7 @@
     { id: "sim-models", label: "spatial interaction models", family: "sim" },
     // named techniques: smaller dots beside their family
     { id: "delta", label: "delta centrality", family: "net", tech: true },
-    { id: "betweenness", label: "betweenness", family: "net", tech: true },
+    { id: "betweenness", label: "betweenness centrality", family: "net", tech: true },
     { id: "shap", label: "SHAP", family: "stat", tech: true },
     { id: "gwr", label: "GWR", family: "geo", tech: true },
     { id: "lisa", label: "Local Moran's I", family: "geo", tech: true },
@@ -60,7 +60,7 @@
       insight: "Which Tube stations hold the network together, and where passengers go when one of them closes.",
       thumbs: ["img/underground/west-hampstead-thumb.webp", "img/underground/waterloo-alternatives-thumb.webp", "img/underground/targeted-removal-thumb.webp"],
       methods: ["network-science", "search", "failure-sim", "delta", "betweenness"],
-      techniques: ["betweenness", "eigenvector", "delta centrality", "targeted removal", "OSMnx routing"] },
+      techniques: ["betweenness centrality", "eigenvector centrality", "delta centrality", "targeted removal", "OSMnx routing"] },
     { id: "supermarket", label: "Location intelligence", img: "img/supermarket/grocery-distance-thumb.webp",
       insight: "A gravity model of shopping trips, used to decide where a new supermarket in Havering should open.",
       thumbs: ["img/supermarket/grocery-distance-thumb.webp", "img/supermarket/coverage-thumb.webp", "img/supermarket/inflow-thumb.webp"],

@@ -5,3 +5,5 @@ assets/
 content/
 DESIGN.md
 PRODUCT.md
+tools/node_modules/
+tools/package-lock.json
